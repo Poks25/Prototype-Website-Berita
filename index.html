@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NewsHub - Berita Terkini</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top custom-navbar">
+    <div class="container-fluid"> <!-- ubah dari .container ke .container-fluid -->
+      <a class="navbar-brand fw-bold text-warning ms-2" href="index.html">NewsHub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-2 me-auto"> <!-- tambahkan ms-2 untuk jarak kecil -->
+          <li class="nav-item"><a class="nav-link active text-warning" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="internasional.html">Internasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="teknologi.html">Teknologi</a></li>
+          <li class="nav-item"><a class="nav-link" href="olahraga.html">Olahraga</a></li>
+          <li class="nav-item"><a class="nav-link" href="hiburan.html">Kuliner</a></li>
+        </ul>
+        <form class="d-flex me-2" role="search">
+          <input id="searchInput" class="form-control me-2" type="search" placeholder="Cari berita..." aria-label="Search">
+          <button class="btn btn-outline-warning" type="button" id="searchBtn">Cari</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="news-header text-center text-white py-5">
+    <h1 class="display-5 fw-bold">Berita Terkini</h1>
+    <p class="lead">Tetap update dengan berita terbaru hari ini</p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container my-5">
+    <div class="row" id="newsContainer">
+
+      <div class="col-md-4 mb-4 fade-in">
+        <div class="card shadow-sm">
+          <img src="https://i0.wp.com/content.bmkg.go.id/wp-content/uploads/IMG_3099.jpg?fit=1280%2C853&ssl=1" class="card-img-top" alt="World News">
+          <div class="card-body">
+            <h5 class="card-title">KTT Dunia Bahas Iklim Global</h5>
+            <p class="card-text"><b>Bali, 25 September 2025 </b>– Pulau Dewata Bali menjadi pusat perhatian dunia dengan berakhirnya rangkaian acara Pertemuan Pan-CLIVAR 2025 dan Simposium CLIVAR. Acara yang diselenggarakan bertepatan dengan peringatan 30 tahun Climate and Ocean: Variability, Predictability and Change (CLIVAR) ini, menegaskan peran strategis Indonesia sebagai poros riset iklim dan laut di Indo-Pasifik.</p>
+            <a href="internasional.html" class="btn btn-primary">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4 fade-in">
+        <div class="card shadow-sm">
+          <img src="https://ratu.ai/wp-content/uploads/2023/05/ai-dalam-bidang-robotika-4.webp" class="card-img-top" alt="Tech News">
+          <div class="card-body">
+            <h5 class="card-title">Terobosan AI di Dunia Robotika</h5>
+            <p class="card-text"><b>Teknologi AI telah berkembang pesat</b> dalam beberapa tahun terakhir, memungkinkan inovasi dan kemajuan signifikan dalam bidang robotika. Salah satu perkembangan utama adalah dalam bidang machine learning, khususnya deep learning. Deep learning memungkinkan robot untuk ‘belajar’ dari pengalaman dan memahami dunia dengan cara yang mirip dengan manusia.</p>
+            <a href="teknologi.html" class="btn btn-primary">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4 fade-in">
+        <div class="card shadow-sm">
+          <img src="https://cdn.grid.id/crop/0x0:0x0/700x465/photo/2025/09/01/screenshot-2025-09-01-055027png-20250901055044.png" class="card-img-top" alt="Sports News">
+          <div class="card-body">
+            <h5 class="card-title">Final Kejuaraan 2025</h5>
+            <p class="card-text"><b>Pemain bulu tangkis tunggal putra China, Shi Yu Qi </b>, menjadi Juara Dunia 2025 setelah menaklukkan Kunlavut Vitidsarn (Thailand). Bertanding pada final Kejuaraan Dunia 2025 di Adidas Arena, Paris, Prancis, Minggu (31/8/2025), Shi menang melalui rubber game.</p>
+            <a href="olahraga.html" class="btn btn-primary">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4 fade-in">
+        <div class="card shadow-sm">
+          <img src="https://mediaindonesia.gumlet.io/news/2025/11/06/1762432740_7f589625f0ad556f665a.png?w=768&dpr=1.5">
+          <div class="card-body">
+            <h5 class="card-title">Alila Solo Hadirkan Teripang dan Jamur Shiitake dalam Buffet 'Harvest in the Orient' yang Mewah</h5>
+            <p class="card-text"><b>Épice Restaurant di Alila Solo menghadirkan sentuhan mewah pada buffe</b>t ‘Harvest in the Orient’ yang sudah dikenal luas, dengan sajian istimewa: Teripang dengan Jamur Shiitake. Hidangan eksklusif ini tersedia setiap Kamis malam sepanjang bulan November 2025 di Épice Restaurant.</p>
+            <a href="olahraga.html" class="btn btn-primary">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4 mb-4 fade-in">
+        <div class="card shadow-sm">
+          <img src="https://akcdn.detik.net.id/community/media/visual/2025/09/24/papan-interaktif-digital-atau-yang-disebut-interactive-flat-panel-ifp-pada-siswa-tunanetra-1758715208110_169.jpeg?w=700&q=90" class="card-img-top" alt="Tech News">
+          <div class="card-body">
+            <h5 class="card-title">Program Digitalisasi Pendidikan Berlanjut, Dalam 5 Tahun Sekolah Bakal Punya 6 IFP</h5>
+            <p class="card-text"><b>Jakarta - Menteri Pendidikan Dasar dan Menengah (Mendikdasmen)</b> Abdul Mu'ti pastikan keberlanjutan program digitalisasi pendidikan ke tahun 2026 serta selama masa pemerintahannya. Ia menyebut ini adalah arahan langsung dari Presiden Prabowo Subianto.</p>
+            <a href="teknologi.html" class="btn btn-primary">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4 fade-in">
+        <div class="card shadow-sm">
+          <img src="https://akcdn.detik.net.id/community/media/visual/2025/10/07/rizki-juniansyah-1759811355788_169.jpeg?w=700&q=90">
+          <div class="card-body">
+            <h5 class="card-title">Rizki Juniansyah Jadi Letda usai Raih Emas Kejuaraan Dunia Angkat Besi</h5>
+            <p class="card-text"> <b>Jakarta - Rizki Juniansyah mendapatkan apresiasi dari Presiden RI Prabowo Subianto</b>
+              , usai meraih emas Kejuaraan Dunia 2025. Rizki diangkat jadi letnan dua TNI.</p>
+            <a href="teknologi.html" class="btn btn-primary">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 bg-dark text-white">
+  
+    <p>Website ini dibuat oleh <b>Dhani Alfarizqi</b> untuk memenuhi tugas <b>UTS Pemrograman Visual II</b>.</p>
+  <p>© 2025 - Semua hak dilindungi.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
